@@ -24,6 +24,8 @@ git merge test_nuria
 
 git checkout test_nuria
 
+git merge master
+
 git push origin test_nuria
 
 ____________________________________
