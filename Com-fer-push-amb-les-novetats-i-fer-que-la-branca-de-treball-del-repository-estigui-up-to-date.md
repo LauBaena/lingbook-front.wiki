@@ -52,12 +52,12 @@ Igual que hem fet per pujat els canvis, ens situem al terminal del SO o al termi
 git checkout master    
  
 
-2.**Fem un merge de la branca master local amb la branca de treball local (test_xxx), per assegurar-nos que està up to date**
+2. **Fem un merge de la branca master local amb la branca de treball local (test_xxx), per assegurar-nos que està up to date**
 
 git merge test_nuria   
- 
 
-3.**Fem un pull del repositori, per assegurar que la branca master local està up to date**
+
+3. **Fem un pull del repositori, per assegurar que la branca master local està up to date**
 
 git pull https://github.com/LauBaena/lingbook-front.git    
  
