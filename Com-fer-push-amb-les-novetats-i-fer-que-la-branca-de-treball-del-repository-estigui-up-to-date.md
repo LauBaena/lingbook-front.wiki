@@ -87,3 +87,5 @@ ____________________________________
 Fem push origin test_NomIntegrant --force
 
 __________________________________
+
+Podem trobar la mateixa informació a la wiki del projecte, del taiga (https://tree.taiga.io/project/mestre-muten-projecte-cat-coders/wiki/git-documentacio)
