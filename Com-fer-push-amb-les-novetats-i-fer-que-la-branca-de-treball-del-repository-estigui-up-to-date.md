@@ -47,10 +47,10 @@ Apreteme l botó de merge
 
 Igual que hem fet per pujat els canvis, ens situem al terminal del SO o al terminal de l'IDE. Si estem al del SO, ens situem al directori del projecte, si no no caldrà, perquè el terminal de l'IDE ja hi està situat.
 
+
 1. **Ens situem a la branca master local**
 
-git checkout master    
- 
+git checkout master      
 
 2. **Fem un merge de la branca master local amb la branca de treball local (test_xxx), per assegurar-nos que està up to date**
 
@@ -60,19 +60,16 @@ git merge test_nuria  
 3. **Fem un pull del repositori, per assegurar que la branca master local està up to date**
 
 git pull https://github.com/LauBaena/lingbook-front.git    
- 
-
-4.**Ens situem a la branca de treball local**
+  
+4. **Ens situem a la branca de treball local**
 
 git checkout test_nuria   
- 
+  
+5. **Fem un merge de la branca de treball local amb la branca master local**
 
-5.**Fem un merge de la branca de treball local amb la branca master local**
+git merge master     
 
-git merge master   
- 
-
-6.**Fem push de la branca de treball local a la branca de treball del repositori**
+6. **Fem push de la branca de treball local a la branca de treball del repositori**
 
 git push origin test_nuria
 
