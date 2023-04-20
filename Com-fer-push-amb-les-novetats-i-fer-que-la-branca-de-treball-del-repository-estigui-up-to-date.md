@@ -78,7 +78,7 @@ git push origin test_nuria
 
 ____________________________________
 
-1. ## ERRORS QUE ENS PODEN SORTIR
+* ## ERRORS QUE ENS PODEN SORTIR
 
 **No ens deixa fer push per aquest error:**
 
