@@ -11,29 +11,29 @@ Ens situem al terminal del SO o al terminal de l'IDE. Si estem al del SO, ens si
 git status   
  
 
-2. Afegim els canvis dels que s'hagi de fer commit (és més fàcil afegir-los tots, però es podria fer per un sol fitxer, també).
+2. **Afegim els canvis dels que s'hagi de fer commit (és més fàcil afegir-los tots, però es podria fer per un sol fitxer, també).**
 
 git add .   
  
 
-3. Fem commit amb un missatge que descrigui quins canvis hem fet
+3. **Fem commit amb un missatge que descrigui quins canvis hem fet**
 
 git commit -m “missatge dels canvis fets”   
  
 
-4. Ja podem fer push de la branca local a la branca del repository
+4. **Ja podem fer push de la branca local a la branca del repository**
 
 git push origin test_xxx
 
 
-5. Anem a Github, a la branca de treball del repository (test_xxx)   
+5. **Anem a Github, a la branca de treball del repository (test_xxx)**   
  
 
-6. Ens demanarà de fer pull request amb la branca master del repository (botó de color verd)
+6. **Ens demanarà de fer pull request amb la branca master del repository (botó de color verd)**
 
 Apretem el botó de pull request
 
-7. Ens demanarà de fer merge (botó de color verd)
+7. **Ens demanarà de fer merge (botó de color verd)**
 
 Apreteme l botó de merge
 
@@ -47,32 +47,32 @@ Apreteme l botó de merge
 
 Igual que hem fet per pujat els canvis, ens situem al terminal del SO o al terminal de l'IDE. Si estem al del SO, ens situem al directori del projecte, si no no caldrà, perquè el terminal de l'IDE ja hi està situat.
 
-1. Ens situem a la branca master local
+1. **Ens situem a la branca master local**
 
 git checkout master    
  
 
-2.Fem un merge de la branca master local amb la branca de treball local (test_xxx), per assegurar-nos que està up to date
+2.**Fem un merge de la branca master local amb la branca de treball local (test_xxx), per assegurar-nos que està up to date**
 
 git merge test_nuria   
  
 
-3.Fem un pull del repositori, per assegurar que la branca master local està up to date
+3.**Fem un pull del repositori, per assegurar que la branca master local està up to date**
 
 git pull https://github.com/LauBaena/lingbook-front.git    
  
 
-4.Ens situem a la branca de treball local
+4.**Ens situem a la branca de treball local**
 
 git checkout test_nuria   
  
 
-5.Fem un merge de la branca de treball local amb la branca master local
+5.**Fem un merge de la branca de treball local amb la branca master local**
 
 git merge master   
  
 
-6.Fem push de la branca de treball local a la branca de treball del repositori
+6.**Fem push de la branca de treball local a la branca de treball del repositori**
 
 git push origin test_nuria
 
